@@ -1,0 +1,152 @@
+[
+  {
+    "tag": "c00",
+    "type": "base",
+    "desc": "initial app",
+    "commit": "d78b464"
+  },
+  {
+    "tag": "c01",
+    "type": "ui_text",
+    "desc": "home desc copy change",
+    "commit": "9975da6"
+  },
+  {
+    "tag": "c02",
+    "type": "logic",
+    "desc": "search adds an item",
+    "commit": "314db3f"
+  },
+  {
+    "tag": "c03",
+    "type": "new_feature_gap",
+    "desc": "add /coupon route, no test",
+    "commit": "0ddfb1a"
+  },
+  {
+    "tag": "c04",
+    "type": "multi_file",
+    "desc": "util adds discount helper (non-breaking)",
+    "commit": "cb516be"
+  },
+  {
+    "tag": "c05",
+    "type": "ui_text",
+    "desc": "profile title copy (not asserted)",
+    "commit": "ca94485"
+  },
+  {
+    "tag": "c06",
+    "type": "logic",
+    "desc": "login trims username (non-breaking)",
+    "commit": "040dd3b"
+  },
+  {
+    "tag": "c07",
+    "type": "logic",
+    "desc": "orders appends an order (non-breaking)",
+    "commit": "f3e9f59"
+  },
+  {
+    "tag": "c08",
+    "type": "locator_break",
+    "desc": "cart-add testid renamed -> cart-add breaks cart.spec",
+    "commit": "d3627e9"
+  },
+  {
+    "tag": "c09",
+    "type": "ui_text",
+    "desc": "search input placeholder change",
+    "commit": "3523be3"
+  },
+  {
+    "tag": "c10",
+    "type": "refactor_noise",
+    "desc": "home.js comment-only refactor",
+    "commit": "bab9bf1"
+  },
+  {
+    "tag": "c11",
+    "type": "multi_file",
+    "desc": "cart + login edited together (non-breaking)",
+    "commit": "3784464"
+  },
+  {
+    "tag": "c12",
+    "type": "route",
+    "desc": "main.js add /home alias (router broad change)",
+    "commit": "1f70c30"
+  },
+  {
+    "tag": "c13",
+    "type": "new_feature_gap",
+    "desc": "add /wishlist route, no test",
+    "commit": "0938e31"
+  },
+  {
+    "tag": "c14",
+    "type": "logic",
+    "desc": "orders.js sort orders (non-breaking)",
+    "commit": "b3530d0"
+  },
+  {
+    "tag": "c15",
+    "type": "assertion_break",
+    "desc": "login message Welcome->Hi breaks login.spec",
+    "commit": "ee165c3"
+  },
+  {
+    "tag": "c16",
+    "type": "ui_text",
+    "desc": "profile edited name Alice->Alice Lee (not asserted equal)",
+    "commit": "49e4293"
+  },
+  {
+    "tag": "c17",
+    "type": "logic",
+    "desc": "util adds taxCents helper (shared, non-breaking)",
+    "commit": "ec89697"
+  },
+  {
+    "tag": "c18",
+    "type": "ui_text",
+    "desc": "profile edit button copy (not asserted)",
+    "commit": "95aabad"
+  },
+  {
+    "tag": "c19",
+    "type": "new_feature_gap",
+    "desc": "add /faq route, no test",
+    "commit": "e345769"
+  },
+  {
+    "tag": "c20",
+    "type": "locator_break",
+    "desc": "search-go testid renamed -> breaks search.spec",
+    "commit": "dbbfcf4"
+  },
+  {
+    "tag": "c21",
+    "type": "assertion_break",
+    "desc": "orders A1 price 1500->1800 breaks orders.spec",
+    "commit": "5be5e5c"
+  },
+  {
+    "tag": "c22",
+    "type": "multi_file",
+    "desc": "home + profile add data-page attr (non-breaking)",
+    "commit": "6ef7907"
+  },
+  {
+    "tag": "c23",
+    "type": "route",
+    "desc": "main.js add /basket alias to cart (router change)",
+    "commit": "35cad9f"
+  },
+  {
+    "tag": "c24",
+    "type": "refactor_noise",
+    "desc": "util.js header comment only",
+    "commit": "53ec865"
+  }
+]

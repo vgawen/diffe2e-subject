@@ -1,0 +1,10 @@
+node_modules/
+work/
+work_exp/
+work_main_replica/
+cov/
+test-results/
+playwright-report/
+pw-report.json
+.DS_Store
+__MACOSX/
