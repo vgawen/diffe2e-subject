@@ -28,9 +28,9 @@ node history/seed.mjs     # 只重建 work/（需先安装 base 依赖）
 
 ## 与 diffe2e 的关系
 
-diffe2e 通过 `DIFFE2E_SUBJECT` 定位本仓库（默认同级目录 `../diffe2e-subject`），读取：
+diffe2e 从同级目录 `../diffe2e-subject` 读取本仓库：
 - `work/`（提交回放）
 - `history/manifest.json`（提交清单）
 - `sideeffect/`（共享状态对照 fixture）
 
-本仓库自带依赖与浏览器准备（`prepare.mjs`），与 diffe2e 的 `prepare.mjs`（pipeline 依赖 + 外部克隆仓库）相互独立。
+本仓库自带依赖与浏览器准备（`prepare.mjs`）；diffe2e 的 `prepare.mjs` 会在需要时自动克隆并调用本仓库的 `prepare.mjs`。
